@@ -379,6 +379,42 @@
         "padding_top": 60,
         "padding_bottom": 60
       }
+    },
+    "section_text_AQdX7E": {
+      "type": "section-text",
+      "blocks": {
+        "heading_PGrPwB": {
+          "type": "heading",
+          "settings": {
+            "text": "<p>Christmas 2026 Opening Hours</p>",
+            "size": 100,
+            "heading_highlight_type": "underline-hand-drawn",
+            "highlight_color": "#000",
+            "highlight_text_color": ""
+          }
+        },
+        "text_37ReJ3": {
+          "type": "text",
+          "settings": {
+            "text": "<h3><strong>Thursday 24th December </strong>- Closed&nbsp;<br/><strong>Friday 25th </strong>&nbsp;<strong>December</strong> - Closed&nbsp;<br/><strong>Saturday 26th </strong>&nbsp;<strong>December </strong>- Closed&nbsp;<br/><strong>Sunday 27th </strong>&nbsp;<strong>December</strong> - Closed&nbsp;<br/><strong>Monday 28th </strong>&nbsp;<strong>December </strong>- 12pm – 5pm<br/><strong>Tuesday 29th </strong>&nbsp;<strong>December</strong> -12pm – 5pm<br/><strong>Wednesday 30th </strong>&nbsp;<strong>December</strong> -12pm – 5pm&nbsp;<br/><strong>Thursday 31th </strong>&nbsp;<strong>December </strong>- Closed&nbsp;<br/><strong>Friday 1st </strong>&nbsp;<strong>January </strong>- Closed&nbsp;<br/><strong>Saturday 2nd </strong>&nbsp; <strong>January </strong>- Closed&nbsp;<br/><strong>Sunday 3rd </strong>&nbsp;<strong>January</strong> - Closed&nbsp;<br/><strong>Monday 4th </strong>&nbsp;<strong>January </strong>- 12pm – 7pm<br/><strong>Tuesday 5th January</strong> - Back to normal</h3>",
+            "size": 100
+          }
+        }
+      },
+      "block_order": [
+        "heading_PGrPwB",
+        "text_37ReJ3"
+      ],
+      "name": "Text",
+      "settings": {
+        "text_position": "center",
+        "bg_color": "",
+        "gradient": "",
+        "text_color": "text-dark",
+        "width": "wrapper--narrow",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
     }
   },
   "order": [
@@ -388,6 +424,7 @@
     "section_text_KGyYkf",
     "section_list_collection_N4P6qh",
     "section_text_KyLm4n",
-    "section_image_with_text_rmgVdA"
+    "section_image_with_text_rmgVdA",
+    "section_text_AQdX7E"
   ]
 }
